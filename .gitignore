@@ -23,3 +23,19 @@ build/
 Thumbs.db
 .vscode/
 .idea/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Vector Databases & Runtime Uploads
+dbv1/
+dbv2/
+dbs/
+docs/uploads/
+
+# Generated Exports & Notebook Checkpoints
+chunks_export.json
+rag_results.json
+.ipynb_checkpoints/
